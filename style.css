@@ -1,0 +1,52 @@
+/*importação de fonte do google */ 
+@import url('https://fonts.googleapis.com/css2?family=Eater&family=Monsieur+La+Doulaise&display=swap');
+@import url('https://fonts.cdnfonts.com/css/minecraft-4');
+@import url('https://fonts.cdnfonts.com/css/death-note-font');
+@import url('https://fonts.cdnfonts.com/css/hornswoggled-nf');
+@import url('https://fonts.cdnfonts.com/css/strawberry-junkies-personal-use');
+@import url('https://fonts.cdnfonts.com/css/garfield');
+* {
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+} /* resete basico */
+h1 {
+    font-family: "Monsieur La Doulaise", cursive;
+    font-weight: 400;
+    font-style: normal;  /* alterar estilo da fonte font-family */
+    font-size: 60px; /*tamanho da fonte */ 
+}
+p {
+    font-family: "Eater", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 45px;
+    font-weight:bold; /* altera a largura da fonte , deixa em negrito e deixa fino tbm   */
+}
+h2 {
+    font-family: 'Minecraft', sans-serif;
+    font-size: 60px ;
+    text-align: center;
+
+}
+h3{
+    font-family: 'Death Note Font', sans-serif;
+    font-size: 60px ;
+    text-align: center;                                        
+}
+h4 {
+    font-family: 'Hornswoggled NF', sans-serif;                                          
+    font-size: 60px ;
+    text-align: center;
+}
+h5{
+
+    font-family: 'Strawberry Junkies Personal Use', sans-serif;
+    font-size: 60px ;
+    text-align: center;
+}
+h6{
+    font-family: 'Garfield', sans-serif;
+    font-size: 60px ;
+    text-align: center;
+}
